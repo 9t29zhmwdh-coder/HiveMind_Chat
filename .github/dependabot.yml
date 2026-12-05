@@ -3,7 +3,7 @@ updates:
   - package-ecosystem: cargo
     directory: "/"
     schedule:
-      interval: weekly
+      interval: monthly
     open-pull-requests-limit: 5
     groups:
       rust-dependencies:
@@ -13,7 +13,7 @@ updates:
   - package-ecosystem: npm
     directory: "/frontend"
     schedule:
-      interval: weekly
+      interval: monthly
     open-pull-requests-limit: 5
     groups:
       web-dependencies:
@@ -23,12 +23,20 @@ updates:
   # Keeps the pinned action SHAs current; without this the pins silently rot.
   - package-ecosystem: github-actions
     directory: "/"
+    groups:
+      monthly:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
     schedule:
-      interval: weekly
+      interval: monthly
     open-pull-requests-limit: 5
 
   - package-ecosystem: docker
     directory: "/"
+    groups:
+      monthly:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
     schedule:
-      interval: weekly
+      interval: monthly
     open-pull-requests-limit: 3

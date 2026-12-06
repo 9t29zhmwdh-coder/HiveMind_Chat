@@ -5,6 +5,24 @@ All notable changes to this project are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.11] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.1.10, each with green checks:
+
+- security(deps): gemeldete Crates gezielt anheben (#75)
+- ci(dependabot): monatlich und gruppiert (#74)
+- chore(deps): Bump dtolnay/rust-toolchain (#78)
+- chore(deps): Bump the monthly group with 7 updates (#77)
+- chore(deps): Bump the rust-dependencies group across 1 directory with 5 updates (#76)
+- chore(deps): Bump the web-dependencies group across 1 directory with 5 updates (#72)
+- chore(deps): Bump rust from `114c7a4` to `ade39a7` (#69)
+- chore(deps): Bump node from `86f07bc` to `5df7998` (#68)
+- chore(deps): Bump debian from `7c7b2c9` to `734a72b` (#66)
+
+---
+
 ## [1.1.10] - 2026-10-12
 
 ### Changed

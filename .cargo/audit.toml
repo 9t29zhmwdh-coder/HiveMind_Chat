@@ -1,0 +1,10 @@
+# cargo-audit config. Every ignore needs a reason and a review date.
+[advisories]
+ignore = [
+    # RUSTSEC-2026-0543: chrono is marked unmaintained (a warning, not a
+    # vulnerability; no fixed version exists). chrono is used directly by
+    # hive-server and indirectly through rusqlite, so there is no drop-in
+    # replacement at the moment. Temporary exception, review by 2027-03-06:
+    # remove it as soon as chrono is maintained again or a successor exists.
+    "RUSTSEC-2026-0543",
+]
